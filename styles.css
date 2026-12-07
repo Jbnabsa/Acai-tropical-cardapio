@@ -1,0 +1,68 @@
+body {
+    font-family: "Manjari", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: clamp(1.5rem, 1.7vw, 1.8rem);
+    line-height: 1.4;
+    box-sizing: border-box;
+    margin: clamp(10px, 2vw, 20px);
+    background-image: linear-gradient(#f70e0e, #f97f04f1, #dcf710f1);
+}
+#logo {
+    width: clamp(15rem, 35vw, 25rem);
+    height: auto;
+}
+h1, h2, h3, h4 {
+  font-family: "Calistoga", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.1;
+  color: #1b1588;
+}
+h1 {
+    font-size: clamp(2.8rem, 4vw, 4rem);
+}
+h2 {
+    font-size: clamp(2.3rem, 3vw, 2.7rem);
+    text-align: center;
+}
+h3 {
+    font-size: clamp(2rem, 2vw, 2.3rem);
+    color: rgb(179, 184, 188);
+} 
+h4 {
+    font-size: clamp(1.7rem, 1.5vw, 2rem);
+}
+.logotipo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+article {
+    background-image: linear-gradient(to right, #4e1470, #2f1e75, #1b1588);
+    border-radius: 15px;
+    padding: 0.5rem;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    text-align: center;
+    margin: 0.8rem;
+    justify-content: center;
+    
+}
+li, p {
+    color: white;
+}
+span {
+    font-weight: 700;
+}
+a {
+   
+    color: #1b1588;
+}
+footer {
+    text-align: center;
+}

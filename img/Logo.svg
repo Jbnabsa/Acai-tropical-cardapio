@@ -1,0 +1,50 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+<title id="title">Açaí Tropical</title><desc id="desc">Logo circular tropical com mar, ilha de areia, duas palmeiras inclinadas e um copo gelado de açaí ao pôr do sol.</desc>
+<defs>
+ <clipPath id="disc"><circle cx="512" cy="512" r="466"/></clipPath>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffb344"/><stop offset=".55" stop-color="#ff7d48"/><stop offset="1" stop-color="#f04f58"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#19b8bd"/><stop offset="1" stop-color="#087d91"/></linearGradient>
+ <linearGradient id="cup" x2="0" y2="1"><stop stop-color="#6f258e"/><stop offset="1" stop-color="#3d145d"/></linearGradient>
+ <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.7"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#3e2350" flood-opacity=".28"/></filter>
+</defs>
+<circle cx="512" cy="512" r="484" fill="#fff4d6"/>
+<circle cx="512" cy="512" r="466" fill="#ef6c45"/>
+<g clip-path="url(#disc)">
+ <rect x="46" y="46" width="932" height="420" fill="url(#sky)"/>
+ <circle cx="512" cy="320" r="88" fill="#ffe58a" opacity=".95"/>
+ <path d="M46 414 Q210 397 356 414 T666 414 T978 410 V630 H46Z" fill="url(#sea)"/>
+ <path d="M46 470 Q190 451 330 470 T610 470 T978 464" fill="none" stroke="#a5ece0" stroke-width="8" opacity=".72"/>
+ <path d="M46 524 Q205 507 352 523 T668 522 T978 516" fill="none" stroke="#b5f1de" stroke-width="6" opacity=".64"/>
+ <path d="M46 581 Q220 564 390 581 T730 577 T978 574" fill="none" stroke="#62d1c7" stroke-width="7" opacity=".66"/>
+ <!-- tilted palms -->
+ <g stroke="#276147" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M277 608 Q294 467 369 361" fill="none" stroke="#87512f" stroke-width="22"/>
+  <path d="M369 361 Q294 338 250 354 Q302 369 359 378 Q300 380 264 411 Q318 394 370 381 Q334 419 328 447 Q362 410 379 382 Q396 419 430 434 Q410 396 383 372 Q435 393 470 378 Q419 364 375 365 Q424 345 442 316 Q399 338 369 361Z" fill="#1b694c" stroke-width="7"/>
+  <path d="M747 608 Q731 468 655 362" fill="none" stroke="#87512f" stroke-width="22"/>
+  <path d="M655 362 Q731 338 777 355 Q725 369 665 379 Q727 381 763 411 Q710 394 655 382 Q692 418 698 447 Q663 410 646 382 Q628 419 593 434 Q614 396 641 373 Q589 393 553 379 Q604 364 649 366 Q600 345 582 317 Q624 338 655 362Z" fill="#1b694c" stroke-width="7"/>
+ </g>
+ <!-- island -->
+ <path d="M153 635 Q260 595 376 617 Q512 647 650 614 Q780 583 871 635 Q827 677 706 688 Q512 710 318 691 Q205 681 153 635Z" fill="#f7d58c"/>
+ <path d="M183 641 Q313 664 457 651 Q653 635 833 643" fill="none" stroke="#eab96b" stroke-width="12" stroke-linecap="round"/>
+ <!-- chilled açaí cup -->
+ <g filter="url(#shadow)">
+  <path d="M432 466 L592 466 L570 647 Q512 666 454 647Z" fill="url(#cup)" stroke="#fff1cf" stroke-width="9"/>
+  <ellipse cx="512" cy="468" rx="83" ry="25" fill="#f3e8ff" stroke="#fff1cf" stroke-width="9"/>
+  <ellipse cx="512" cy="470" rx="68" ry="16" fill="#57206f"/>
+  <path d="M472 493 L458 620" stroke="#a962bd" stroke-width="10" opacity=".72" stroke-linecap="round"/>
+  <path d="M550 503 L543 530 M568 546 L561 572 M527 585 L520 611" stroke="#c9f8f2" stroke-width="8" stroke-linecap="round"/>
+  <!-- fruit topping -->
+  <ellipse cx="488" cy="459" rx="17" ry="9" fill="#7b338c"/><ellipse cx="518" cy="454" rx="18" ry="9" fill="#53206c"/><ellipse cx="541" cy="461" rx="15" ry="8" fill="#8b3e9a"/>
+  <path d="M512 399 L512 444" stroke="#f8f1dc" stroke-width="8" stroke-linecap="round"/>
+  <path d="M507 400 L517 400" stroke="#e8f8f0" stroke-width="13" stroke-linecap="round"/>
+ </g>
+ <path d="M164 729 Q512 760 860 729" fill="none" stroke="#fff1cf" stroke-width="10" opacity=".75"/>
+ <!-- lower sea and badge text -->
+ <rect x="46" y="747" width="932" height="231" fill="#087d91"/>
+ <path d="M46 752 Q220 727 390 752 T730 748 T978 746" fill="none" stroke="#7ce2d2" stroke-width="9"/>
+ <text x="512" y="837" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="bold" letter-spacing="2" fill="#fff3cc" stroke="#075d6d" stroke-width="3" paint-order="stroke">AÇAÍ</text>
+ <text x="512" y="911" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="9" fill="#ffdf8d">TROPICAL</text>
+</g>
+<circle cx="512" cy="512" r="466" fill="none" stroke="#fff4d6" stroke-width="15"/>
+<circle cx="512" cy="512" r="479" fill="none" stroke="#d75c40" stroke-width="5"/>
+</svg>
